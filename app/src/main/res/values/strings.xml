@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Meu Diário Inteligente</string>
+    <string name="add_note">Adicionar nota</string>
+    <string name="title">Título</string>
+    <string name="content">Conteúdo</string>
+    <string name="save">Salvar</string>
+</resources>
